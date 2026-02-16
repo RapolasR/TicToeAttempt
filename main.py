@@ -15,6 +15,9 @@ blockH = 15
 blockW = blockH
 
 
+#sixxx seveeeeen
+
+
 baseX = 30
 baseY = 30
 
